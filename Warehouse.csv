@@ -1,0 +1,11 @@
+﻿Warehouse_ID,Wearhouse_Location,Capacity,Current_Stock,Manager_Name,Contact_No
+W001,Pune,5000,3200,Mr.Patil,9876543210
+W002,Mumbai,7000,5400,Mr.Sharma,9876543211
+W003,Nagpur,4000,2100,Mr.Deshmukh,9876543212
+W004,Nashik,4500,2500,Mr.Pawar,9876543213
+W005,Aurangabad,6000,4100,Mr. Kulkularni,9876543214
+W006,Sangali,3500,1800,Mr.Jadhav,9876543215
+W007,Kolhapur,3800,2000,Mr.Chavan,9876543216
+W008,Satara,3000,1500,Mr.Shinde,9876543217
+W009,Shrirampur,4200,2300,Mr.More,9876543218
+W010,Solapur,4800,2900,Mr.Kale,9876543219

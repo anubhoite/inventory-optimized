@@ -1,0 +1,31 @@
+﻿Product_ID,Product_Name,Category,Stock_Quantity,Sales_quantity,Purchase_cost,Selling _price,Supplier,Lead_time_Days,Wearhouse_Location
+101,Laptop,Electronics ,50,200,40000,50000,Supplier_A,7,Pune
+102,Mouse,Electronics ,120,80,300,500,Supplier_B,5,Mumbai
+103,Printer,Electronics ,60,10,8000,10000,Supplier_C,10,Nagpur
+104,Keyboard,Electronics ,90,150,700,1200,Supplier_B,6,Pune
+105,Headphones,Electronics ,40,180,1200,2000,Supplier_A,8,Mumbai
+106,Chair,Furniture,70,25,1500,2500,Supplier_D,12,Nagpur
+107,Table,Furniture,30,15,5000,7500,Supplier_D,15,Pune
+108,Pen,Stationary,500,450,5,10,Supplier_E,3,Mumbai
+109,Notebook,Stationary,300,200,20,40,Supplier_E,4,Nagpur
+110,Bottle,Home,150,100,80,150,Supplier_F,6,Pune
+111,Bag,Accessories,80,90,600,1200,Supplier_G,9,Mumbai
+112,Shoes,Fashion,60,140,800,1500,Supplier_H,10,Nagpur
+113,T-Shirt,Fashion,100,250,200,500,Supplier_H,7,Pune
+114,Jeans,Fashion,40,60,900,1500,Supplier_H,12,Mumbai
+115,Watch,Accessories,25,75,1200,2500,Supplier_G,14,Nagpur
+116,Mobile,Electronics ,55,220,15000,20000,Supplier_A,6,Pune
+117,Tablet,Electronics ,35,90,18000,24000,Supplier_A,9,Mumbai
+118,Smart Tv ,Electronics ,20,40,25000,32000,Supplier_C,14,Nagpur
+119,Speaker,Electronics ,60,130,2000,3500,Supplier_B,8,Pune
+120,Power Bank,Electronics ,75,160,800,1400,Supplier_B,6,Mumbai
+121,USB Cable,Electronics ,200,180,50,120,Supplier_B,4,Nagpur
+122,Charger,Electronics ,150,170,200,500,Supplier_B,5,Pune
+123,Router,Electronics ,40,60,1500,2500,Supplier_C,10,Mumbai
+124,HardDisk,Electronics ,30,45,2500,4000,Supplier_C,12,Nagpur
+125,SSD,Electronics ,25,55,3500,5000,Supplier_C,11,Pune
+126,Monitor,Electronics ,35,75,6000,9000,Supplier_A,9,Mumbai
+127,CPU,Electronics ,20,50,20000,27000,Supplier_A,13,Nagpur
+128,Graphics Card,Electronics ,10,25,30000,42000,Supplier_A,15,Pune
+129,RAM,Electronics ,60,110,2000,3200,Supplier_B,7,Mumbai
+130,Microphone,Electronics ,45,95,1000,1800,Supplier_B,8,Nagpur
